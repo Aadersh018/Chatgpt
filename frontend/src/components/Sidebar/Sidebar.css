@@ -1,0 +1,53 @@
+.sidebar{
+  padding: 20px 10px;
+  height: 100vh;
+  overflow:auto;
+  background-color: #202020;
+  color:white;
+  display:flex;
+  flex-direction:column;  
+  gap:20px;
+  align-items:flex-start;
+}
+
+.sidebar svg{
+  width:30px;
+  height:30px;
+  color:white;
+  cursor: pointer;
+}
+
+.newchat{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  border-radius:10px;
+  padding:10px;
+  cursor: pointer;
+  transition: all 0.1s;
+}
+
+.recent{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:10px;
+  border-radius:10px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+#ham{
+  margin-left:10px;
+  margin-bottom:20px;
+}
+
+.recent:hover{
+  background-color: #333333;
+}
+
+.newchat:hover{
+  background-color: #333333;
+}
